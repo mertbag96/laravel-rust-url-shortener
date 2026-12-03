@@ -15,7 +15,7 @@ and Inertia props. The React pages are shared unchanged between them.
 
 The three apps are load-tested against each other in [laravel-url-shortener-benchmark](https://github.com/mertbag96/laravel-url-shortener-benchmark): 7 server setups, 7 endpoints, a concurrency sweep and 3 repeats of every run.
 
-On the redirect endpoint at 50 connections, this app handled about 11,900 requests per second, against about 10,200 for Go, 3,900 for PHP on Laravel Octane with FrankenPHP and 730 for PHP on PHP-FPM. The full results, and how they were measured, are in that repo.
+On the redirect endpoint at 50 connections, this app handled about 11,900 requests per second, against about 10,200 for Go, 3,900 for PHP on Laravel Octane with FrankenPHP and 730 for PHP on PHP-FPM. See the [interactive results page](https://claude.ai/artifact/B6Em3W2h2mYwP66ZP3J5gC) for charts, and that repo for the full results and how they were measured.
 
 ## Features
 
